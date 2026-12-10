@@ -3,7 +3,7 @@
  "package": "delorean",
  "version": "1.0.0",
  "title": "مكتبة delorean للغة APL",
- "description": "مكتبة delorean للغة APL. كلمات عربية للغة APL تلف حزمة delorean.",
+ "description": "التعامل مع التواريخ والمناطق الزمنية بسهولة بأسماء عربية: التحويل وحساب الثواني.",
  "entry": "delorean_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
